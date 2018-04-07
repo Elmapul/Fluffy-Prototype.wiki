@@ -3,3 +3,10 @@
 
 ### Personagens
 [Fluffy](https://github.com/Elmapul/Fluffy-Prototype/wiki/Fluffy)
+
+### Armas
+### Itens
+### Física (regras de magia)
+
+### Raças
+### Classes
