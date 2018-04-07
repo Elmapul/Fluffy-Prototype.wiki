@@ -10,7 +10,7 @@ fluffy era aficionada por histórias (ficticias) de heróis que salvavam o mundo
  a criança chega na bilioteca fala com o bibliotecário e ele pede que ponha o livro numa pilha de livros que aguardavam por ser  organizados, pouco tempo depois ele chama fluffy pra organiza-los.
 durante a organização fluffy percebe o novo livro estranho e percebe do que se tratava (um livro de selamento com seres perigosos selados nele), nesse momento, a protagonista faz o que "qualquer" pessoa sã que cresceu fascinada com histórias de heróis faria...
 
-coloca o mundo em risco de propósito pra poder salva-lo!
+**coloca o mundo em risco de propósito pra poder salva-lo!**
 Fluffy libera os monstros pra poder realizar seu sonho de ser uma heroina!
 
 e assim começa nossa história, com essa... agente pode chamar ela de heroína? uma anti herói talvez? ou sei lá como se chama esse caso especifico?
