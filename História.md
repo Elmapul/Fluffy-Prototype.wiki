@@ -11,8 +11,8 @@ fluffy era aficionada por histórias (ficticias) de heróis que salvavam o mundo
 durante a organização fluffy percebe o novo livro estranho e percebe do que se tratava (um livro de selamento com seres perigosos selados nele), nesse momento, a protagonista faz o que "qualquer" pessoa sã que cresceu fascinada com histórias de heróis faria...
 
 coloca o mundo em risco de propósito pra poder salva-lo!
-ela libera os monstros pra poder realizar seu sonho de ser uma heroina!
+Fluffy libera os monstros pra poder realizar seu sonho de ser uma heroina!
 
-e assim começa nossa história, com essa... agente pode chamar ela de heroina? uma anti herói talvez? ou sei lá como se chama esse caso especifico?
+e assim começa nossa história, com essa... agente pode chamar ela de heroína? uma anti herói talvez? ou sei lá como se chama esse caso especifico?
 em fim... 
-a protagonista agora terá uma longa jornada pela frente reunindo e fazendo amigos ao longo da jornada pra se tornar uma heroina!
+a protagonista agora terá uma longa jornada pela frente reunindo e fazendo amigos ao longo da jornada pra se tornar uma heroína!
