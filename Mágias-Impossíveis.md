@@ -17,9 +17,13 @@ e por ai vai.
 este documento visa descrever o que é ou não possível de fazer no universo de fluffy, ou pelo menos, o que a maioria das pessoas sabe que é possível ou não.
 
 
-###Coisas impossíveis:
+**Coisas impossíveis:**
 portais inter-dimensionais.
 viagem no tempo
 
-###Possíveis com itens sagrados/divinos.
+**Possíveis com itens sagrados/divinos.**
 reviver alguém. (phoenix down)
+
+**Não se sabe se é possível, nem se é impossível**
+Aliens
+
