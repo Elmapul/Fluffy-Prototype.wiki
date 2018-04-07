@@ -6,7 +6,7 @@
 
 ### Armas
 ### Itens
-### Física (regras de magia)
+### Física (sistema de magia)
 
 ### Raças
 ### Classes
