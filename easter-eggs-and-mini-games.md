@@ -6,5 +6,5 @@
 sokoban?
 
 # world puzzles
-sokoban?
-slipery floor
+* sokoban?
+* slipery floor
