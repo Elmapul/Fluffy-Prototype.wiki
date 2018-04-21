@@ -17,5 +17,8 @@ Fluffy é mais passa mais tempo com livros e mangás, yui passa mais tempo vendo
 Fluffy adora rpgs narrados, yui já é mais voltado pra jrpgs digitais.
 fluffy não costuma pensar muito em românce, na possibilidade de arrumar um namorado ou casar, yui vive "no mundo" de waifus.
 
+**trait  interaction witht he world**
+o mundo não funciona realmente como "batalha por turnos", mas é assim que a fluffy "encherga" o mundo (veja-a como uma chunibyou se assim desejar)
+
 
 
