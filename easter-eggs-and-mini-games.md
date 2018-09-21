@@ -9,3 +9,7 @@ sokoban?
 # world puzzles
 * sokoban?
 * slipery floor
+* breaking floor (walace gym)
+* not being seeing (make sense in the plot)
+* lost woods /teleport
+* secret box/cube on top floor (slipery floor)
