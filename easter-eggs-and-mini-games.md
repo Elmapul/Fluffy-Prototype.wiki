@@ -3,7 +3,8 @@
 -this feature is also called, what happens when no one is seeing? 
 
 # character responsabilities
--often some characters will complain things during battles like how they are sleepy, "sleepy? oh no! dont tell me you played all night instead of sleeping" "-er, nope  i... well... kind of..."
+* often some characters will complain things during battles like how they are sleepy:
+ "sleepy? oh no! dont tell me you played all night instead of sleeping" "-er, nope  i... well... kind of..."
 
 # virtual video games 
 (may give real world prizes that may help the progress)
