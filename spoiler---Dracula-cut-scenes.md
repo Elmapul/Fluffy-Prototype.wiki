@@ -5,4 +5,5 @@
 * turn into bat
 * light bender (sun? pff)
 * blood bender/coagulation to make shadow (sun? pff)
+* bat barrier (sumon bats to destroy the player attacks before they reach dracula)
 * indirect attacks (basket time! with fireballs and anti friend fire aura)
